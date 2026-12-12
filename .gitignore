@@ -1,0 +1,6 @@
+*.asv
+*.mat
+*.csv
+.DS_Store
+*:Zone.Identifier
+Transformed_Dataset/
