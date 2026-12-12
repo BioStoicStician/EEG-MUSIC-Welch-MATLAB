@@ -87,6 +87,12 @@ EEG-MUSIC-Welch-MATLAB/
 
 ---
 
+## Associated Publication
+
+This preprocessing pipeline was used in the following peer-reviewed study:
+
+- **Emotional State Classification from MUSIC-Based Features of Multichannel EEG Signals**, *Bioengineering* 10(1), 99 (2023) — [MDPI Article](https://www.mdpi.com/2306-5354/10/1/99)
+
 ## License
 
 MIT License — completely free to use, modify, and distribute. See [LICENSE](LICENSE).
