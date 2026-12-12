@@ -87,11 +87,24 @@ EEG-MUSIC-Welch-MATLAB/
 
 ---
 
-## Associated Publication
+## Citation & Associated Publication
 
-This preprocessing pipeline was used in the following peer-reviewed study:
+This preprocessing pipeline was used in the following peer-reviewed study. If you use this repository in your research, please cite:
 
-- **Emotional State Classification from MUSIC-Based Features of Multichannel EEG Signals**, *Bioengineering* 10(1), 99 (2023) — [MDPI Article](https://www.mdpi.com/2306-5354/10/1/99)
+> **Hossain, S. A.**, Rahman, M. A., Chakrabarty, A., Rashid, M. A., Kuwana, A., & Kobayashi, H. (2023). Emotional State Classification from MUSIC-Based Features of Multichannel EEG Signals. *Bioengineering*, 10(1), 99. https://doi.org/10.3390/bioengineering10010099 ([MDPI](https://www.mdpi.com/2306-5354/10/1/99))
+
+```bibtex
+@article{hossain2023music_eeg,
+  author  = {Hossain, Sakib Abrar and Rahman, Md. Asadur and Chakrabarty, Amitabha and Rashid, Mohd Abdur and Kuwana, Anna and Kobayashi, Haruo},
+  title   = {Emotional State Classification from MUSIC-Based Features of Multichannel EEG Signals},
+  journal = {Bioengineering},
+  year    = {2023},
+  volume  = {10},
+  number  = {1},
+  pages   = {99},
+  doi     = {10.3390/bioengineering10010099}
+}
+```
 
 ## License
 
